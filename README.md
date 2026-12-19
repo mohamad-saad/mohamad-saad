@@ -16,6 +16,11 @@
 
 ---
 
+### Currently
+
+- **Software Engineer at [Interphase](https://www.interphase.me/)** for about 4 years, building [**Populus**](https://populus.solutions/), a live cloud low-code platform for building full business systems, from procurement to HR.
+- Populus covers workflows, data tables, dashboards and reporting, integrations, Kanban boards, portals, a builder engine, and roles and permissions. I've built it from its earlier version into the platform it is today.
+
 ### What I build
 
 - **n8n workflow automation:** repetitive processes automated, with data moving between your tools on its own.
